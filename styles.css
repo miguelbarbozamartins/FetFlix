@@ -1,0 +1,82 @@
+/* Estilo geral do body */
+body {
+    color: white;
+    background: black;
+    margin: 0px;
+    font-family: "WDXL Lubrifont TC", sans-serif;
+    margin-bottom: 50px;
+}
+
+/* Cabeçalho */
+header {
+    border-bottom: solid 1px rgb(192, 0, 0);
+    padding: 20px;
+    font-size: 32px;
+    color: rgb(192, 0, 0);
+    font-family: "WDXL Lubrifont TC", sans-serif;
+}
+
+/* Estilo do iframe */
+iframe {
+    border: 3px solid rgb(192, 0, 0);
+    border-radius: 8px;
+}
+
+/* Seção chamada */
+.chamada {
+    background: rgb(15, 15, 15);
+    padding-bottom: 80px;
+    padding-top: 80px;
+    display: flex;
+    justify-content: center;
+}
+
+.chamada-texto {
+    margin-right: 5%;
+}
+
+h1 {
+    font-size: 50px;
+}
+
+p {
+    font-size: 20px;
+}
+
+
+/* Adicionando borda às imagens da categoria */
+.categoria-videos img {
+    border: 3px solid rgb(192, 0, 0); /* cor da borda */
+    border-radius: 8px; /* cantos arredondados */
+    transition: transform 0.2s; /* efeito ao passar o mouse */
+}
+
+.categoria-videos img:hover {
+    transform: scale(1.05); /* leve aumento ao passar o mouse */
+}
+
+/* Layout da categoria-videos */
+.categoria-videos { 
+    display: flex;
+    overflow-x: auto;
+    gap: 10px;
+}
+
+.categoria {
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
+.categoria-videos img {
+    opacity: 0.7;
+    height: 200px;
+}
+
+.categoria-videos img:hover {
+    opacity: 1.0;
+    border: 2px solid rgb(255, 0, 0);
+}
+
+.categoria h2 {
+    color: rgb(192, 0, 0);
+}
